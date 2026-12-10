@@ -1,0 +1,20 @@
+# Local game assets and decompiled EA sources
+/original/
+/decompiled/
+/src/
+/build/
+*.gfx
+*.binary
+*.swf
+*.as
+*.package
+*.ts4script
+*.save
+*.save.ver*
+localthumbcache.package
+# Local configuration and tools
+.env
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
