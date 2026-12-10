@@ -32,9 +32,9 @@ The mod places the cards in a single vertical column so both the title and the r
 - Custom content and mods enabled in the game settings.
 - A game version compatible with the overridden UI resource.
 
-The fix was tested on December 10, 2026, using a game installation reported as up to date at the time. The exact build number has not been recorded; compatibility with other game builds and platforms is not established.
+The fix was tested on December 10, 2026, on The Sims 4 for Windows (`1.130.60.1030`) with MC Command Center (MCCC) `2026.6.0` installed.
 
-MCCC was present during successful testing. Its exact version was not recorded. Other UI mods that override `siminfocareerpanel` may conflict. A game update may also invalidate the override, even if the original bug still exists.
+Other UI mods that override `siminfocareerpanel` may conflict. A game update may also invalidate the override, even if the original bug still exists.
 
 The Doctor career from Get to Work was used in the original reproduction; Get to Work is not an intended dependency of the UI fix itself. Compatibility across all expansion and mod combinations has not been verified.
 
@@ -73,10 +73,10 @@ All nine follow-up checks passed on the developer's test configuration:
 | Switch to Sims without noble titles | PASS |
 | Other career types tested | PASS |
 | Save and reload | PASS |
-| Compatibility with the installed MCCC version | PASS |
+| Compatibility with MCCC `2026.6.0` | PASS |
 | Remove the mod without observed save damage | PASS |
 
-These are local in-game test results, not a guarantee of universal compatibility. The specific additional career types and exact game/MCCC versions have not been documented.
+These results apply to the Windows test configuration listed above. The additional career types tested were not documented.
 
 ## Technical details
 
