@@ -1,5 +1,9 @@
 # Noble Career UI Fix
 
+**В The Sims 4 после получения дворянского титула через брак пропадает карточка обычной карьеры**
+
+[Скачать Noble Career UI Fix v1.0.0-rc.1 (.package)](https://github.com/Pupengagen/NobleCareerUIFix/releases/download/v1.0.0-rc.1/NobleCareerUIFix_1.0.0-rc.1.package) · [Релиз на GitHub](https://github.com/Pupengagen/NobleCareerUIFix/releases/tag/v1.0.0-rc.1)
+
 ![Обложка Noble Career UI Fix](assets/cover.png)
 
 [English version](README.md) · [История изменений](CHANGELOG.md)
@@ -7,8 +11,6 @@
 **Версия:** 1.0.0-rc.1 (кандидат на релиз)  
 **Игра:** The Sims 4 — «Королевская власть и наследие» (Royalty & Legacy)  
 **Тип модификации:** переопределение интерфейса (`.package`)
-
-**Статус релиза:** кандидат на релиз протестирован локально. Файл `.package` не входит в стартовый комплект репозитория.
 
 ## Описание
 
@@ -41,7 +43,7 @@ Noble Career UI Fix исправляет панель «Карьера» у пе
 ## Установка
 
 1. Закройте The Sims 4. При проверке новой версии мода или игры рекомендуется создать резервную копию сохранений.
-2. Получите файл `.package` Noble Career UI Fix из комплекта релиза. Если он находится в ZIP-архиве, распакуйте его.
+2. Скачайте файл `.package` Noble Career UI Fix по ссылке в начале страницы. Если вы скачали ZIP-архив, сначала распакуйте его.
 3. Поместите файл `.package` в папку Mods, например:
 
    ```text
