@@ -1,5 +1,9 @@
 # Noble Career UI Fix
 
+**The Sims 4: Royalty & Legacy — career card missing after gaining a noble title through marriage**
+
+[Download Noble Career UI Fix v1.0.0-rc.1 (.package)](https://github.com/Pupengagen/NobleCareerUIFix/releases/download/v1.0.0-rc.1/NobleCareerUIFix_1.0.0-rc.1.package) · [GitHub release](https://github.com/Pupengagen/NobleCareerUIFix/releases/tag/v1.0.0-rc.1)
+
 ![Noble Career UI Fix cover](assets/cover.png)
 
 [Русская версия](README.ru.md) · [Changelog](CHANGELOG.md)
@@ -7,8 +11,6 @@
 **Version:** 1.0.0-rc.1 (release candidate)  
 **Game:** The Sims 4 — Royalty & Legacy  
 **Mod type:** UI override (`.package`)
-
-**Release status:** The release candidate has been tested locally. A downloadable `.package` is not included in this repository starter.
 
 ## Overview
 
@@ -41,7 +43,7 @@ The Doctor career from Get to Work was used in the original reproduction; Get to
 ## Installation
 
 1. Close The Sims 4 and back up your saves if you are testing a new mod or game update.
-2. Obtain the Noble Career UI Fix `.package` from the release distribution. If it is packaged in a ZIP archive, extract it first.
+2. Download the Noble Career UI Fix `.package` using the link at the top of this page. If you downloaded a ZIP archive, extract it first.
 3. Place the `.package` in your Mods folder, for example:
 
    ```text
