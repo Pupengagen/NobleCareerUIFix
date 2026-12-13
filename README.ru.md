@@ -2,7 +2,7 @@
 
 **В The Sims 4 после получения дворянского титула через брак пропадает карточка обычной карьеры**
 
-[Скачать Noble Career UI Fix v1.0.0-rc.1 (.package)](https://github.com/Pupengagen/NobleCareerUIFix/releases/download/v1.0.0-rc.1/NobleCareerUIFix_1.0.0-rc.1.package) · [Релиз на GitHub](https://github.com/Pupengagen/NobleCareerUIFix/releases/tag/v1.0.0-rc.1)
+[Скачать Noble Career UI Fix v1.0.0-rc.1 (.package)](https://github.com/Pupengagen/NobleCareerUIFix/releases/download/v1.0.0-rc.1/NobleCareerUIFix_1.0.0-rc.1.package) · [Релиз на GitHub](https://github.com/Pupengagen/NobleCareerUIFix/releases/tag/v1.0.0-rc.1) · [Скачать на CurseForge](https://www.curseforge.com/sims4/mods/noble-career-ui-fix)
 
 ![Обложка Noble Career UI Fix](assets/cover.png)
 
