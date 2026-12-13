@@ -2,7 +2,7 @@
 
 **The Sims 4: Royalty & Legacy — career card missing after gaining a noble title through marriage**
 
-[Download Noble Career UI Fix v1.0.0-rc.1 (.package)](https://github.com/Pupengagen/NobleCareerUIFix/releases/download/v1.0.0-rc.1/NobleCareerUIFix_1.0.0-rc.1.package) · [GitHub release](https://github.com/Pupengagen/NobleCareerUIFix/releases/tag/v1.0.0-rc.1)
+[Download Noble Career UI Fix v1.0.0-rc.1 (.package)](https://github.com/Pupengagen/NobleCareerUIFix/releases/download/v1.0.0-rc.1/NobleCareerUIFix_1.0.0-rc.1.package) · [GitHub release](https://github.com/Pupengagen/NobleCareerUIFix/releases/tag/v1.0.0-rc.1) · [Download on CurseForge](https://www.curseforge.com/sims4/mods/noble-career-ui-fix)
 
 ![Noble Career UI Fix cover](assets/cover.png)
 
